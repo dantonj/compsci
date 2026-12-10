@@ -2,8 +2,6 @@
 
 Working through the Nand2Tetris course to understand how computers work, from fundamental logic gates to hardware, software, and applications.
 
-# Progress
-
 ## Project 1 — Boolean Logic
 
 ### Structure
